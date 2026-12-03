@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Upload Profile Picture</title>
+    <style>
+        h3 {
+            color: whitesmoke;
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: rgb(22, 22, 22);
+        }
+
+        input {
+            background: none;
+            padding: 10px;
+            color: white;
+            margin-left: 10px;
+            border: 0.5px solid white;
+            border-radius: 20px;
+        }
+    </style>
+</head>
+
+<body>
+    <h3>Upload Profile Picture</h3>
+    <form autocomplete="off" action="/upload" method="post" enctype="multipart/form-data">
+        <input type="file" name="image" accept="image/*" required>
+        <input type="submit" value="Upload File"
+            style="background-color: rgb(10, 148, 222); margin-left: 20px;border-radius: 20px;border: none; cursor: pointer;">
+    </form>
+    <div style="margin-top: 20px; margin-left: 10px;">
+        <a href="/profile" style="color: lightskyblue; text-decoration: none;">Back to Profile</a>
+    </div>
+</body>
+
+</html>
